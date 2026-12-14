@@ -24,12 +24,24 @@ def view_students():
             print(student)
 
 
+def search_student():
+    name = input("Enter student name to search: ")
+
+    for student in students:
+        if student["name"].lower() == name.lower():
+            print("Student found:", student)
+            return
+
+    print("Student not found!")
+
+
 def main():
     while True:
         print("\n--- Student Management System ---")
         print("1. Add Student")
         print("2. View Students")
-        print("3. Exit")
+        print("3. Search Student")
+        print("4. Exit")
 
         choice = input("Enter your choice: ")
 
@@ -38,10 +50,8 @@ def main():
         elif choice == "2":
             view_students()
         elif choice == "3":
+            search_student()
+        elif choice == "4":
             break
         else:
             print("Invalid choice!")
-
-
-if __name__ == "__main__":
-    main()
