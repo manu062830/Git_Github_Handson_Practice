@@ -1,4 +1,4 @@
-print("Welcome to Student Management System")
+print("Welcome to Python and AIML Student Management System")
 students = []
 
 def add_student():
